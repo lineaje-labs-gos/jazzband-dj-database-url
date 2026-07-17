@@ -2,10 +2,21 @@
 skip-string-normalization = 1
 
 [tool.mypy]
-show_error_codes=true
-disallow_untyped_defs=true
-disallow_untyped_calls=true
-warn_redundant_casts=true
+show_error_codes = true
+disallow_untyped_defs = true
+disallow_untyped_calls = true
+warn_redundant_casts = true
 
 [tool.pyright]
 typeCheckingMode = "strict"
+
+[project]
+version = "2.3.0+lineaje.1"
+maintainers = [
+    { name = "Lineaje DepFixer", email = "221268890+Lineaje-DepFixer@users.noreply.github.com" },
+]
+
+[project.urls]
+Homepage = "https://github.com/lineaje-labs-gos/jazzband-dj-database-url"
+Repository = "https://github.com/lineaje-labs-gos/jazzband-dj-database-url"
+Tracker = "https://github.com/lineaje-labs-gos/jazzband-dj-database-url/issues"

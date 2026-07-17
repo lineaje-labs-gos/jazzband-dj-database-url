@@ -6,7 +6,7 @@ readme = Path("README.rst").read_text()
 
 setup(
     name="dj-database-url",
-    version="2.3.0",
+    version="2.3.0+lineaje.1",
     url="https://github.com/jazzband/dj-database-url",
     license="BSD",
     author="Original Author: Kenneth Reitz, Maintained by: JazzBand Community",
@@ -14,7 +14,7 @@ setup(
     long_description=readme,
     long_description_content_type="text/x-rst",
     packages=["dj_database_url"],
-    install_requires=["Django>=4.2", "typing_extensions >= 3.10.0.0"],
+    install_requires=["Django>=5.2.16", "typing_extensions >= 3.10.0.0"],
     include_package_data=True,
     package_data={
         "dj_database_url": ["py.typed"],
